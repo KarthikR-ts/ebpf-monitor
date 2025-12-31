@@ -1,0 +1,31 @@
+# Binaries
+bin/
+monitor
+server
+
+# eBPF Generated
+pkg/ebpf/bpf_bpfel.go
+pkg/ebpf/bpf_bpfeb.go
+pkg/ebpf/bpf_bpfel.o
+pkg/ebpf/bpf_bpfeb.o
+headers/vmlinux.h
+
+# Node
+node_modules/
+dist/
+web/dist/
+web/node_modules/
+.eslintcache
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
